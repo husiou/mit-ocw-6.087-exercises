@@ -1,0 +1,18 @@
+- low level language, don't run as root
+- start with comments
+- #include statements and preprocessor definitions
+- function prototypes and var declarations
+- main function, then other functions
+- same as java syntax for vars
+- functions must be declared and prototyped
+    - return_type function_name(args)
+- return, parameters, void
+- two mains parameters either void or (int argc, char **argv)
+- \\ (backslash) \' (apastrophe) \" (quotation)
+- \b \t \r \n backspace, tab, carriage return linefeed
+- puts = print string to stoud
+- putchar = print char to stout
+- getchar(), gets(string)
+- global/preprocessor (#define msg "hello")
+- define a func: #define add3(x,y,z) (x + y + z)
+- if, ifdef, ifndef, else. elif, endif
