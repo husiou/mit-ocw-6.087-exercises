@@ -16,7 +16,31 @@ int main(void) {
     printf("round of pi is %d\n", C);
     printf("ceil of pi is %d\n", D);
     printf("floor of 3.99 is %d\n", E);
-    printf("abs val of -1 is %d\n", F);
+    printf("abs val of -1 is %f\n", F);
     printf("log of 3 is %f\n", G);
     printf("sin of 45 is %f\n", H);
+
+    // circle circumfrence
+    const double PI = 3.14159; // const cant be changed
+    int radius;
+    double circumfrence;
+
+    printf("\nRadius of circle:");
+    scanf("%d", &radius);
+
+    circumfrence = 2 * PI * radius;
+    printf("circumfrence is %f\n", circumfrence);
+
+    double X;
+    double Y;
+    double Z;
+
+    printf("one side of your triangle:");
+    scanf("%lf", &X);
+
+    printf("another side of your triangle:");
+    scanf("%lf",&Y);
+
+    Z = sqrt(X*X + Y*Y);
+    printf("your hypotenuse is: %f", Z);
 }
