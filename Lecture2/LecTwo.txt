@@ -1,0 +1,35 @@
+- c is a fast, low level, static (compiled), typed, and structured
+- operators: +-*/%
+- expressions: int x,y,z - x=y*2+z*3
+- datatype of an object in memory determines set of values it can have
+- operators manipulate an object
+- expressions: combination of values, vars, operators, and functs
+- vars must not use keywords, start with numbers, or use certain signs (like $)
+- datatype families
+	- numeric: (int, float)
+	- char: (char)
+	- user defined: struct: group of different var types ; union: group of different var types, share memory and one member holds a valid value
+- unsigned numeric types have double the range
+- depending on device architecture either big endian or little endian formats
+	- big endian: most significant bits (leftmost) occupy lower address
+	- little endian: least significant bits (rightmost) occupy the lower address	
+- unsigned vars look like: unsigned long ul = 3UL;
+
+pop quiz 2
+no , yes, no , right , 4, -2
+yes (int starting with 0 is base 8), yes, yes, right, 4, -2
+
+- relational operators produce a boolean result, where 1 is "true" and 0 is "false"
+- short circuit eval for if the conditional expression can be determined early
+- x++ is the same as ++x and works for -
+
+bitwise operators
+- and or xor bitwise operators compare two bytes and give a resultant byte, and if both are 1, or if at least one is 1, xor if only one is 1
+- left shift by 1 multiplies by 2 (binary)
+- right shift divides by 2 (binary)
+
+ternary operator '?:' works like an if else statement: sign=x>0?:-1; is the same as if (x>0) sign = 1 else sign = -1
+
+implicit type conversion: when an operation is done between two data types, data is promoted to most precise operand
+*/% have higher priority than +-
+== != have higher priority than && ||
