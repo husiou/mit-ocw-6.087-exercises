@@ -18,6 +18,35 @@ white space: c = ' ' || c = "\t" || c = "\n"
 2.3
 Consider int val=0xCAFE; Write expressions using bitwise operators that do the following:
 • test if atleast three of last four bits (LSB) are on
- - 
+ -     int val = 0xCAFE;
+    //a.
+    int count = 0;
+    int k1 = 0xE & 1;
+    int k2 = 0xE & 2;
+    int k3 = 0xE & 4;
+    int k4 = 0xE & 8;
+    
+    if(k1 == 1) {
+        count++;
+    }
+    if(k2 == 2) {
+        count++;
+    }
+    if(k3 == 4) {
+        count++;
+    }
+    if(k4 == 8) {
+        count++;
+    }
+    
+
+    if(count >= 3) {
+        printf("3 of last 4 bits are on");
+    }
 • reverse the byte order (i.e., produce val=0xFECA)
+-  int original = val;
+    int temp = 0xCA;
+    val = (original << 8) + temp;
 • rotate fourbits (i.e., produce val=0xECAF)
+-   int tmp = 0xCAF;
+    val = (original << 12) + tmp;
